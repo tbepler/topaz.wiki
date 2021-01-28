@@ -1,5 +1,5 @@
 List of topaz commands:
 
-* `topaz denoise`
+* [`topaz denoise`](https://github.com/tbepler/topaz/wiki/topaz-denoise)
 * `topaz train`
 * `topaz extract`
